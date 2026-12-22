@@ -1,0 +1,11 @@
+{
+  "name": "banco-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Banco de preguntas tipo test a partir de PDFs",
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.mjs",
+    "test": "node --test"
+  }
+}

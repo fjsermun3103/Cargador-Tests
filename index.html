@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Crea tu banco de preguntas tipo test a partir de PDFs y practica con ellas.">
+  <title>Banco de test</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%230b242b'/><path d='M4 14h4v6H4zM10 14h4v6h-4zM16 14h4v6h-4zM4 4h4v6H4z' fill='%235ce0a4'/><path d='M10 4h4v6h-4z' fill='%23ffd042'/></svg>">
+  <link rel="preload" href="vendor/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <p class="nombre">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13h6v9H2zM9 13h6v9H9zM16 13h6v9h-6zM2 2h6v9H2z" fill="var(--bien)"/><path d="M9 2h6v9H9z" fill="var(--accion)" stroke="var(--accion-canto)"/><path d="M17 3h4v7h-4z" fill="none" stroke="var(--linea)" stroke-width="2"/></svg>
+      Banco de test
+    </p>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#practicar">Practicar</a></li>
+        <li><a href="#anadir">Añadir PDF</a></li>
+        <li><a href="#banco">Mi banco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <noscript><p>Esta web necesita JavaScript para leer los PDFs y guardar tus preguntas.</p></noscript>
+  </main>
+
+  <!-- Lo que se escribe aquí lo leen en voz alta los lectores de pantalla. -->
+  <p id="anuncio" class="solo-lectores" role="status"></p>
+</body>
+</html>
